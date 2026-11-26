@@ -1,8 +1,8 @@
 # Acer Books Canada — Book Catalogue
 
-> All 22 titles published by Acer Books Canada, an independent publisher in Montréal, Québec. Prices are in Canadian dollars (CAD). Books are sold on Amazon; each entry links to its Amazon page or an Amazon search.
+> All 24 titles published by Acer Books Canada, an independent publisher in Montréal, Québec. Prices are in Canadian dollars (CAD). Books are sold on Amazon; each entry links to its Amazon page or an Amazon search.
 
-Generated from the publisher's database on 2026-11-16.
+Generated from the publisher's database on 2026-11-26.
 
 ## Acer Series (9)
 
@@ -246,7 +246,7 @@ On constaterait alors qu’elle n’est ni paradisiaque ni utopique; elle paraî
 
 Atlantis abrite une civilisation oubliée, énigmatique et obscure. Là se déroulera le périple sanglant du mystérieux Éverill qui dévoilera les secrets de la cité perdue, petit à petit…
 
-## Acer Essays (4)
+## Acer Essays (5)
 
 ### 牛棚乱翻书
 
@@ -301,6 +301,20 @@ Atlantis abrite une civilisation oubliée, énigmatique et obscure. Là se déro
 
 字找的快乐，是属于自己的快乐。一个人有一个人的局限，一代人有一代人的活法，我用自己有限的写作，记录移居生活的片段，为自己留下酸甜苦辣的记忆，比如《瘟疫下的圣诞节》。或许，这些记录也能为他人了解蒙城生活提供一个视角，和一点信息。通过写作，我找到了属于自己的语言归属感。无论是英语的困境，还是汉语的疏离，都在字里行间得到了释放与和解。
 
+### 微观列传:Big Shots' Bios by Small Patatoes
+
+- Author: 姜国娟
+- Published: 2026-11-10
+- Publisher: Acer Books
+- ISBN: 978-1069240897
+- Pages: 328
+- Price: CAD 24.00 paperback
+- Availability: In Stock
+- Book page: https://acerbooks.ca/book/big-shots-bios-by-small-patatoes
+- Buy on Amazon: https://www.amazon.com/Big-Shots-Bios-Small-Patatoes/dp/1069240893/ref=sr_1_1?crid=1BG841PQO3HFZ&dib=eyJ2IjoiMSJ9.MEWa0X3rZEll5MZ69TYfHlBGfJDDpkfqzpIh3NkrPtxUxQqoYvFNY5Q0VDHMLwnV.fqe41WqcbxV6fwVC-oHtLzK1STdxRX6zRWTXa27rqYo&dib_tag=se&keywords=jiang+guojuan&qid=1795632110&sprefix=jiang+guojuan%2Caps%2C165&sr=8-1
+
+你翻开《史记》，随便哪一页，都能撞见一个人在最艰难的时刻做出的选择：伯夷叔齐饿死首阳山，伍子胥鞭尸复仇，商鞅车裂而死，吴起被射杀，韩非死在狱中......这些人没有一个善终，可他们留下的那一点光，两千多年后还在照亮某个蒙特利尔深秋里读书的人。铄墨把这些光收集起来，用"微观"的棱镜重新折射，让它们照进草叶、牛背、乌鸦翅膀、蜘蛛网、松鼠尾巴，照进那些被宏大叙事忽略的角落。而我们这些读者，就在这些角落里，重新认出了自己。
+
 ### 自惜身薄祜——红楼奸雄贾雨村: Jia Yucun Character Analysis
 
 - Author: 姜国娟 Jiang Guojuan
@@ -316,7 +330,7 @@ Atlantis abrite une civilisation oubliée, énigmatique et obscure. Là se déro
 
 贾雨村的人物形象一直是个奸佞小人。本书发现贾雨村可能存在不为人所知的真实一面给有缘一见的红迷朋友们来探讨。【念奴娇】红楼梦断缘来何处，恨天情海里，各生牵结。软玉娇花虚幻境，假作真时迷灭。弱质霜欺，浓愁寒浸，冷月伤圆缺。红楼风雨，泪清香瘦凝绝。念念诗意乾坤，奇纹锦彩，堪比朝霞蔚。力透炎凉今世界，写遍千人千别。痴尽于痴，爱离于爱，梦断高山雪。青霄长望，任它云散云歇。
 
-## Acer Poetry (2)
+## Acer Poetry (3)
 
 ### 枫吟唐韵--芸香诗社诗词选第二辑 Traditional Chinese Poetry from Yunxiang Club II
 
@@ -339,6 +353,19 @@ Atlantis abrite une civilisation oubliée, énigmatique et obscure. Là se déro
 征鴻足跡，青衿氣氛。春秋漫卉，南北雋文。
 
 芸台雅舍，風雅佳人。心融香草，集律情真。
+
+### 枫吟唐韵 芸香诗社诗词选 第三辑
+
+- Author: 马新云 等
+- Publisher: Acer Books
+- ISBN: 1069240880
+- Pages: 276
+- Price: CAD 22.99 paperback
+- Availability: In Stock
+- Book page: https://acerbooks.ca/book/feng-yin-tang-yun-yun-xiang-shi-she-shi-ci-xuan-di-san-ji
+- Buy on Amazon: https://www.amazon.com/%E6%9E%AB%E5%90%9F%E5%94%90%E9%9F%B5-%E8%8A%B8%E9%A6%99%E8%AF%97%E7%A4%BE%E8%AF%97%E8%AF%8D%E9%80%89-%E7%AC%AC%E4%B8%89%E8%BE%91-Traditional-Yunxiang/dp/1069240885/ref=sr_1_1?crid=ZR8P688DPNP6&dib=eyJ2IjoiMSJ9.gXz9jNMp_bxFRtcjEdXAKw.-RA0Bulwc2vrDmVPRHkAieWGIvzhOXSN4W4jSnJF5Go&dib_tag=se&keywords=%E6%9E%AB%E5%90%9F%E5%94%90%E9%9F%B5+%E8%8A%B8%E9%A6%99%E8%AF%97%E7%A4%BE%E8%AF%97%E8%AF%8D%E9%80%89+%E7%AC%AC%E4%B8%89%E8%BE%91&qid=1795631748&sprefix=%E6%9E%AB%E5%90%9F%E5%94%90%E9%9F%B5+%E8%8A%B8%E9%A6%99%E8%AF%97%E7%A4%BE%E8%AF%97%E8%AF%8D%E9%80%89+%E7%AC%AC%E4%B8%89%E8%BE%91%2Caps%2C236&sr=8-1
+
+诗集所选十九位诗人的古体诗词，品类多样。内涵丰富 ：或怀乡思亲、咏海外人生，或关怀现实时事、歌咏大自然，或唱和友人丶题画配景，形式上从古体诗的四言五言七言诗到近体的五七言绝句、律诗，还有长中短调的词作。各种诗词形式齐备，古风味浓郁，注重平仄押韵，讲究对仗工整，追求意境悠远，可谓古瓶装美酒，旧体出新意，读来别有滋味。可以看出他们深厚的古典文学修养。
 
 ### 蒙特利尔的银色月光: Montreal's Silver Moonlight
 
