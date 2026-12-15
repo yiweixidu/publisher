@@ -2,7 +2,7 @@
 
 > All 24 titles published by Acer Books Canada, an independent publisher in Montréal, Québec. Prices are in Canadian dollars (CAD). Books are sold on Amazon; each entry links to its Amazon page or an Amazon search.
 
-Generated from the publisher's database on 2026-11-26.
+Generated from the publisher's database on 2026-12-15.
 
 ## Acer Series (9)
 
@@ -402,12 +402,11 @@ Atlantis abrite une civilisation oubliée, énigmatique et obscure. Là se déro
 ### Katie's Secret Museum / Le Musée Secret de Katie / Katie的秘密美术馆
 
 - Author: Kate Hong 洪嘉咛
-- Language: English, français, 中文
 - Published: 2025-12-11
 - Publisher: Leaflettes
 - ISBN: 978-1-0692408-7-3
 - Pages: 86
-- Price: CAD 28.00 hardcover
+- Price: CAD 58.00 hardcover
 - Availability: In Stock
 - Book page: https://acerbooks.ca/book/katie-s-secret-museum-le-mus-e-secret-de-katie-katie
 - Search on Amazon: https://www.amazon.ca/s?k=978-1-0692408-7-3
